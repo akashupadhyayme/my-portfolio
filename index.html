@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akash Upadhyay | Front-end Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="dark-theme">
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Loading Screen -->
+    <div id="loader">
+        <div class="spinner">
+            <div class="double-bounce1"></div>
+            <div class="double-bounce2"></div>
+        </div>
+    </div>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar" id="scroll-bar"></div>
+    </div>
+
+    <!-- Particle Background -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Navbar -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">AU<span class="neon-text">.</span></div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="icon-btn"><i class="fas fa-sun"></i></button>
+                <div class="hamburger">
+                    <div class="line1"></div>
+                    <div class="line2"></div>
+                    <div class="line3"></div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h3 class="greeting slide-up">Hello, World! I'm</h3>
+            <h1 class="name slide-up delay-1">Akash Upadhyay</h1>
+            <h2 class="title slide-up delay-2">Front-end Developer</h2>
+            <p class="intro slide-up delay-3">
+                Building responsive, user-friendly web experiences using HTML5, CSS3, JavaScript, Tailwind CSS, React, Bootstrap, and jQuery.
+            </p>
+            <div class="cta-buttons slide-up delay-4">
+                <a href="#projects" class="btn btn-primary glow-btn">See Projects</a>
+                <a href="#contact" class="btn btn-outline glass-btn">Contact Me</a>
+            </div>
+            <div class="floating-icons">
+                <a href="#skills" title="HTML5"><i class="fab fa-html5 float-icon icon-1"></i></a>
+                <a href="#skills" title="CSS3"><i class="fab fa-css3-alt float-icon icon-2"></i></a>
+                <a href="#skills" title="JavaScript"><i class="fab fa-js float-icon icon-3"></i></a>
+                <a href="#skills" title="React.js"><i class="fab fa-react float-icon icon-4"></i></a>
+            </div>
+        </div>
+        <div class="hero-image slide-up delay-2">
+            <div class="image-wrapper glass-panel">
+                <!-- Secondary background image -->
+                <div class="profile-bg"></div>
+                <!-- Profile Image -->
+                <div class="avatar-container">
+                    <img src="aka.png" alt="Akash Upadhyay" class="profile-img">
+                    <div class="glow-circle"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <h2 class="section-title reveal">About <span class="neon-text">Me</span></h2>
+        <div class="about-container reveal">
+            <div class="about-text glass-card">
+                <p>I am Akash Upadhyay, a Front-end Developer focused on responsive design, clean code, and user-first interfaces.</p>
+                <p>I build interactive websites using HTML5, CSS3, JavaScript, Tailwind CSS, React.js, Bootstrap, and jQuery while maintaining fast load times and accessible layouts.</p>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card glass-card reveal delay-1">
+                    <i class="fas fa-briefcase stat-icon"></i>
+                    <h3 class="counter" data-target="2">0</h3>
+                    <p>Internships</p>
+                </div>
+                <div class="stat-card glass-card reveal delay-2">
+                    <i class="fas fa-project-diagram stat-icon"></i>
+                    <h3 class="counter" data-target="2">0</h3>
+                    <p>Featured Projects</p>
+                </div>
+                <div class="stat-card glass-card reveal delay-3">
+                    <i class="fas fa-certificate stat-icon"></i>
+                    <h3 class="counter" data-target="4">0</h3>
+                    <p>Certifications</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <h2 class="section-title reveal">Technical <span class="neon-text">Skills</span></h2>
+        <div class="skills-grid reveal">
+            <div class="skill-card glass-card">
+                <i class="fab fa-html5 skill-icon" style="color: #E34F26;"></i>
+                <h3>HTML5</h3>
+                <div class="skill-bar" data-width="98%"><div class="skill-progress" style="width: 0;"></div></div>
+            </div>
+            <div class="skill-card glass-card">
+                <i class="fab fa-css3-alt skill-icon" style="color: #264DE4;"></i>
+                <h3>CSS3</h3>
+                <div class="skill-bar" data-width="95%"><div class="skill-progress" style="width: 0;"></div></div>
+            </div>
+            <div class="skill-card glass-card">
+                <i class="fab fa-js skill-icon" style="color: #F7DF1E;"></i>
+                <h3>JavaScript</h3>
+                <div class="skill-bar" data-width="92%"><div class="skill-progress" style="width: 0;"></div></div>
+            </div>
+            <div class="skill-card glass-card">
+                <i class="fas fa-wind skill-icon" style="color: #38B2AC;"></i>
+                <h3>Tailwind CSS</h3>
+                <div class="skill-bar" data-width="90%"><div class="skill-progress" style="width: 0;"></div></div>
+            </div>
+            <div class="skill-card glass-card">
+                <i class="fab fa-react skill-icon" style="color: #61DAFB;"></i>
+                <h3>ReactJS</h3>
+                <div class="skill-bar" data-width="88%"><div class="skill-progress" style="width: 0;"></div></div>
+            </div>
+            <div class="skill-card glass-card">
+                <i class="fab fa-bootstrap skill-icon" style="color: #7952B3;"></i>
+                <h3>Bootstrap</h3>
+                <div class="skill-bar" data-width="85%"><div class="skill-progress" style="width: 0;"></div></div>
+            </div>
+            <div class="skill-card glass-card">
+                <i class="fas fa-code skill-icon" style="color: #0069C0;"></i>
+                <h3>jQuery</h3>
+                <div class="skill-bar" data-width="82%"><div class="skill-progress" style="width: 0;"></div></div>
+            </div>
+            <div class="skill-card glass-card">
+                <i class="fab fa-git skill-icon" style="color: #F05032;"></i>
+                <h3>Git</h3>
+                <div class="skill-bar" data-width="88%"><div class="skill-progress" style="width: 0;"></div></div>
+            </div>
+        </div>
+    </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <h2 class="section-title reveal">Featured <span class="neon-text">Projects</span></h2>
+            <div class="projects-grid">
+                <div class="project-card glass-card reveal">
+                    <div class="project-img bg-gradient-1"></div>
+                    <div class="project-content">
+                        <h3 class="project-title">Online Trip Plan</h3>
+                        <p class="project-desc">Responsive trip planning website with booking forms, destination listings, and interactive UI for smooth travel discovery.</p>
+                        <div class="tech-stack">
+                            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn-small"><i class="fab fa-github"></i> Code</a>
+                            <a href="#" class="btn-small btn-primary"><i class="fas fa-external-link-alt"></i> Demo</a>
+                        </div>
+                    </div>
+                </div>
+        
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    <!-- Services & Resume Section -->
+    <section id="services" class="section">
+        <h2 class="section-title reveal">What I <span class="neon-text">Offer</span></h2>
+        <div class="services-grid reveal">
+            <div class="service-card glass-card">
+                <i class="fas fa-laptop-code service-icon"></i>
+                <h3>Responsive UI</h3>
+                <p>Designing mobile-first, adaptive layouts for seamless browsing on every device.</p>
+            </div>
+            <div class="service-card glass-card">
+                <i class="fas fa-palette service-icon"></i>
+                <h3>Frontend Development</h3>
+                <p>Implementing polished interfaces with modern HTML, CSS, and JavaScript techniques.</p>
+            </div>
+            <div class="service-card glass-card">
+                <i class="fas fa-rocket service-icon"></i>
+                <h3>Performance Optimization</h3>
+                <p>Improving load times, animations, and overall page responsiveness.</p>
+            </div>
+            <div class="service-card glass-card">
+                <i class="fas fa-layer-group service-icon"></i>
+                <h3>Component Design</h3>
+                <p>Building reusable UI patterns using Bootstrap, Tailwind CSS, and jQuery.</p>
+            </div>
+            <div class="service-card glass-card">
+                <i class="fas fa-users service-icon"></i>
+                <h3>Collaborative Delivery</h3>
+                <p>Working with designers and teams to align development with product goals.</p>
+            </div>
+        </div>
+        
+        <div class="resume-section reveal">
+            <h2 class="section-title mt-5">Experience & <span class="neon-text">Education</span></h2>
+            <div class="timeline">
+                <div class="timeline-item glass-card">
+                    <div class="timeline-dot"></div>
+                    <h4 class="timeline-date">15/03/2025 - 15/04/2025</h4>
+                    <h3>Code Alpha Intern</h3>
+                    <p>Full-stack developer, Lucknow, U.P.</p>
+                    <p class="text-sm">Developed a dynamic e-commerce website with product catalogs, shopping cart flows, and responsive UI elements.</p>
+                </div>
+                <div class="timeline-item glass-card">
+                    <div class="timeline-dot"></div>
+                    <h4 class="timeline-date">26/02/2025 - 26/03/2025</h4>
+                    <h3>Oasis Infobyte Internship</h3>
+                    <p>Web development intern, New Delhi, India</p>
+                    <p class="text-sm">Built the front end for an HR management system using Angular and PrimeNg; integrated APIs and optimized routing.</p>
+                </div>
+                <div class="timeline-item glass-card">
+                    <div class="timeline-dot"></div>
+                    <h4 class="timeline-date">2022 - 2025</h4>
+                    <h3>Bachelor of Computer Applications</h3>
+                    <p>Veer Bahadur Singh Purvanchal University, Jaunpur</p>
+                    <p class="text-sm">Focused on web development, programming, and practical application design.</p>
+                </div>
+            </div>
+            <div class="text-center mt-3">
+                <a href="Akash-Upadhyay-FlowCV-Resume-20250721 (1).pdf" class="btn btn-primary glow-btn" download><i class="fas fa-file-download"></i> Download Resume</a>
+            </div>
+            <div class="certificate-list glass-card mt-4">
+                <h3>Certificates</h3>
+                <ul>
+                    <li>Building Blog using MERN Stack - Udemy</li>
+                    <li>HTML - Udemy</li>
+                    <li>Diploma in Computer Application - Hi-tech</li>
+                    <li>Linux System Administrator - Digital Adda</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <h2 class="section-title reveal">Get In <span class="neon-text">Touch</span></h2>
+        <div class="contact-container reveal">
+            <div class="contact-info glass-card">
+                <h3>Contact Information</h3>
+                <p>Let's build something great together.</p>
+                <ul class="info-list">
+                    <li><i class="fas fa-map-marker-alt"></i> Noida, India</li>
+                    <li><i class="fas fa-phone"></i> +91 83036 52601</li>
+                    <li><i class="fas fa-envelope"></i> akashupadhyayme@gmail.com</li>
+                    <li><i class="fab fa-github"></i> <a href="https.github.com/akashupadhyayme" target="_blank">github.com/akashupadhyayme</a></li>
+                    <li><i class="fab fa-linkedin"></i> <a href="#" target="_blank">linkedin.com/in/akashupadhyayme</a></li>
+                </ul>
+            </div>
+            <form action="https://formspree.io/f/xqenweoq" method="POST" class="contact-form glass-card">
+    <div class="form-group">
+        <input type="text" id="name" name="name" placeholder="Your Name" required>
+        <label for="name">Your Name</label>
+    </div>
+    <div class="form-group">
+        <input type="email" id="email" name="email" placeholder="Your Email" required>
+        <label for="email">Your Email</label>
+    </div>
+    <div class="form-group">
+        <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+        <label for="message">Your Message</label>
+    </div>
+    <button type="submit" class="btn btn-primary glow-btn w-100">Send Message <i class="fas fa-paper-plane"></i></button>
+</form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">Akash Upadhyay<span class="neon-text">.</span></div>
+            <div class="social-links">
+                <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="social-icon"><i class="fas fa-envelope"></i></a>
+            </div>
+            <p>&copy; 2026 Akash Upadhyay. All rights reserved.</p>
+        </div>
+        <button id="scroll-top" class="glass-btn"><i class="fas fa-arrow-up"></i></button>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
